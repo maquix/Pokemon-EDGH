@@ -1,0 +1,236 @@
+# Ruta 23 (56) - Meseta Anñil (33)
+56,North,5,33,South,0
+# ROUTE 39 (105) - ROUTE 38 fix (104)
+105,East,0,104,West,0
+# ROUTE 45 (111) - ROUTE 38 fix (104)
+111,North,0,104,South,221
+# ECRUTEAK CITY NC (92) - ROUTE 38 fix (104)
+92,West,10,104,East,0
+# ROUTE 37 (103) - ROUTE 38 fix (104)
+103,West,0,104,East,26
+# ROUTE 44 nc fix (110) - MAHOGANY TOWN (93)
+110,West,0,93,East,0
+# ROUTE 42 (108) - MAHOGANY TOWN (93)
+108,East,0,93,West,0
+# ROUTE 37 (103) - MAHOGANY TOWN (93)
+103,North,100,93,South,0
+# ROUTE 43 (109) - MAHOGANY TOWN (93)
+109,South,0,93,North,0
+# NEW BARK TOWN (85) - Ruta 27 (60)
+85,East,0,60,West,84
+# Ruta 26 (59) - Ruta 27 (60)
+59,West,0,60,East,0
+# ROUTE 33 (99) - AZALEA TOWN (88)
+99,West,0,88,East,0
+# ROUTE 32 (98) - AZALEA TOWN (88)
+98,South,0,88,North,33
+# ROUTE 32 (98) - ROUTE 33 (99)
+98,South,7,99,North,0
+# ROUTE 43 (109) - ROUTE 44 nc fix (110)
+109,East,54,110,West,0
+# Olivine City NC (91) - ROUTE 39 (105)
+91,North,10,105,South,0
+# ROUTE 45 (111) - BLACKTHORN CITY (94)
+111,North,0,94,South,0
+# ROUTE 46 (112) - BLACKTHORN CITY (94)
+112,East,0,94,West,108
+# ROUTE 41 NC (107) - CIANWOOD CITY (89)
+107,West,9,89,East,0
+# ROUTE 46 (112) - ROUTE 45 (111)
+112,East,0,111,West,72
+# NEW BARK TOWN (85) - ROUTE 45 (111)
+85,West,0,111,East,118
+# ROUTE 46 (112) - ROUTE 40 (106)
+112,North,0,106,South,251
+# ROUTE 41 NC (107) - ROUTE 40 (106)
+107,North,23,106,South,0
+# Olivine City NC (91) - ROUTE 40 (106)
+91,West,18,106,East,0
+# ROUTE 30 (96) - ROUTE 29 (95)
+96,East,52,95,West,0
+# NEW BARK TOWN (85) - ROUTE 29 (95)
+85,West,0,95,East,2
+# CHERRYGROVE CITY NC (86) - ROUTE 29 (95)
+86,East,0,95,West,2
+# NEW BARK TOWN (85) - ROUTE 30 (96)
+85,North,0,96,South,111
+# CHERRYGROVE CITY NC (86) - ROUTE 30 (96)
+86,North,0,96,South,1
+# ROUTE 31 (97) - ROUTE 30 (96)
+97,South,0,96,North,0
+# VIOLET CITY (87) - ROUTE 30 (96)
+87,East,44,96,West,0
+# ROUTE 37 (103) - ROUTE 36 (102)
+103,South,0,102,North,10
+# VIOLET CITY (87) - ROUTE 36 (102)
+87,West,6,102,East,0
+# ECRUTEAK CITY NC (92) - ROUTE 42 (108)
+92,East,18,108,West,0
+# ROUTE 37 (103) - ROUTE 42 (108)
+103,North,40,108,South,0
+# ROUTE 43 (109) - ROUTE 42 (108)
+109,West,54,108,East,0
+# VIOLET CITY (87) - ROUTE 31 (97)
+87,East,3,97,West,0
+# ROUTE 37 (103) - ECRUTEAK CITY NC (92)
+103,North,0,92,South,0
+# VIOLET CITY (87) - ROUTE 32 (98)
+87,South,0,98,North,1
+# Ruta 17 (50) - Ruta 16 (49)
+50,North,0,49,South,0
+# Ciudad Azulona (29) - Ruta 16 (49)
+29,West,13,49,East,0
+# Ruta 10 (43) - Ruta 16 (49)
+43,South,0,49,North,257
+# Ruta 11 (44) - Pueblo Lavanda (27)
+44,East,0,27,West,72
+# Ruta 12 (45) - Pueblo Lavanda (27)
+45,North,0,27,South,0
+# Ruta 8 (41) - Pueblo Lavanda (27)
+41,East,5,27,West,0
+# Ruta 9 (42) - Pueblo Lavanda (27)
+42,East,84,27,West,0
+# Ruta 10 (43) - Pueblo Lavanda (27)
+43,South,0,27,North,0
+# Ruta 11 (44) - Ruta 5 (38)
+44,West,0,38,East,122
+# Ruta 7 (40) - Ruta 5 (38)
+40,East,0,38,West,37
+# Ruta 8 (41) - Ruta 5 (38)
+41,West,0,38,East,45
+# Ruta 3 (36) - Ruta 5 (38)
+36,East,10,38,West,0
+# Ruta 14 (47) - Ruta 5 (38)
+47,West,0,38,East,190
+# Ruta 9 (42) - Ruta 5 (38)
+42,West,34,38,East,0
+# Ciudad Azafrán (31) - Ruta 5 (38)
+31,North,0,38,South,0
+# Ciudad Celeste (26) - Ruta 5 (38)
+26,South,0,38,North,0
+# Ruta 4 (37) - Ruta 5 (38)
+37,East,40,38,West,0
+# Ciudad Verde (24) - Ruta 22 (55)
+24,West,0,55,East,0
+# Ruta 2 (35) - Ruta 22 (55)
+35,South,0,55,North,54
+# Ruta 6 (39) - Ruta 11 (44)
+39,East,42,44,West,0
+# Ciudad Carmín (28) - Ruta 11 (44)
+28,East,2,44,West,0
+# Ruta 12 (45) - Ruta 11 (44)
+45,West,48,44,East,0
+# Ciudad Azafrán (31) - Ruta 11 (44)
+31,East,82,44,West,0
+# Ruta 15 (48) - Ruta 11 (44)
+48,East,0,44,West,98
+# Ciudad Celeste (26) - Ruta 11 (44)
+26,East,162,44,West,0
+# Ruta 10 (43) - Ruta 11 (44)
+43,West,157,44,East,0
+# Ruta 18 (51) - Ruta 17 (50)
+51,North,0,50,South,1
+# Ciudad Carmín (28) - Ruta 6 (39)
+28,North,3,39,South,0
+# Ruta 8 (41) - Ruta 6 (39)
+41,West,35,39,East,0
+# Ruta 14 (47) - Ruta 6 (39)
+47,West,0,39,East,110
+# Ruta 9 (42) - Ruta 6 (39)
+42,West,114,39,East,0
+# Ciudad Azafrán (31) - Ruta 6 (39)
+31,South,0,39,North,2
+# Ruta 8 (41) - Ciudad Carmín (28)
+41,West,75,28,East,0
+# Ruta 14 (47) - Ciudad Carmín (28)
+47,West,0,28,East,70
+# Ruta 9 (42) - Ciudad Carmín (28)
+42,West,154,28,East,0
+# Ruta 13 (46) - Ruta 12 (45)
+46,North,48,45,South,0
+# Ruta 8 (41) - Ruta 12 (45)
+41,East,29,45,West,0
+# Ruta 14 (47) - Ruta 12 (45)
+47,North,72,45,South,0
+# Ruta 9 (42) - Ruta 12 (45)
+42,East,108,45,West,0
+# Pueblo Paleta (23) - Ruta 1 (34)
+23,North,0,34,South,0
+# Ciudad Verde (24) - Ruta 1 (34)
+24,South,2,34,North,0
+# Ruta 21 (54) - Pueblo Paleta (23)
+54,North,0,23,South,0
+# Ciudad Fucsia (30) - Ruta 18 (51)
+30,West,10,51,East,0
+# Ruta 7 (40) - Ciudad Azulona (29)
+40,West,0,29,East,0
+# Ruta 15 (48) - Ciudad Azulona (29)
+48,West,0,29,East,183
+# Ciudad Fucsia (30) - Ruta 7 (40)
+30,East,0,40,West,183
+# Ruta 19 (52) - Ruta 7 (40)
+52,East,0,40,West,226
+# Ciudad Azafrán (31) - Ruta 7 (40)
+31,West,0,40,East,3
+# Ciudad Celeste (26) - Ruta 7 (40)
+26,West,77,40,East,0
+# Ruta 25 (58) - Ruta 24 (57)
+58,West,2,57,East,0
+# Ciudad Celeste (26) - Ruta 24 (57)
+26,North,0,57,South,4
+# Ruta 4 (37) - Ruta 24 (57)
+37,North,108,57,South,0
+# Ruta 2 (35) - Ciudad Verde (24)
+35,South,2,24,North,0
+# Ciudad Plateada (25) - Ruta 2 (35)
+25,South,1,35,North,0
+# Ruta 14 (47) - Ruta 13 (46)
+47,East,0,46,West,0
+# Ruta 19 (52) - Ciudad Fucsia (30)
+52,North,0,30,South,17
+# Ruta 15 (48) - Ciudad Fucsia (30)
+48,West,0,30,East,0
+# Ciudad Azafrán (31) - Ruta 8 (41)
+31,East,5,41,West,0
+# Ruta 15 (48) - Ruta 8 (41)
+48,East,0,41,West,175
+# Ciudad Celeste (26) - Ruta 8 (41)
+26,East,85,41,West,0
+# Ruta 10 (43) - Ruta 8 (41)
+43,West,80,41,East,0
+# Ruta 20 (53) - Ruta 19 (52)
+53,East,0,52,West,5
+# Ruta 15 (48) - Ruta 19 (52)
+48,West,43,52,East,0
+# Ruta 3 (36) - Ciudad Plateada (25)
+36,West,0,25,East,19
+# Ciudad Azafrán (31) - Ruta 3 (36)
+31,West,0,36,East,50
+# Ciudad Celeste (26) - Ruta 3 (36)
+26,West,30,36,East,0
+# Ruta 4 (37) - Ruta 3 (36)
+37,South,0,36,North,57
+# Ciudad Azafrán (31) - Ruta 14 (47)
+31,East,150,47,West,0
+# Ruta 15 (48) - Ruta 14 (47)
+48,East,0,47,West,30
+# Ciudad Celeste (26) - Ruta 14 (47)
+26,East,230,47,West,0
+# Ciudad Azafrán (31) - Ruta 9 (42)
+31,East,0,42,West,74
+# Ruta 15 (48) - Ruta 9 (42)
+48,East,0,42,West,254
+# Ciudad Celeste (26) - Ruta 9 (42)
+26,East,6,42,West,0
+# Ruta 10 (43) - Ruta 9 (42)
+43,West,1,42,East,0
+# Ruta 4 (37) - Ciudad Azafrán (31)
+37,East,80,31,West,0
+# Isla Canela (32) - Ruta 20 (53)
+32,East,0,53,West,35
+# Isla Canela (32) - ROUTE 21 (2) (185)
+32,North,0,185,South,0
+# Ruta 21 (54) - ROUTE 21 (2) (185)
+54,South,6,185,North,0
+# Ruta 4 (37) - Ciudad Celeste (26)
+37,East,0,26,West,0

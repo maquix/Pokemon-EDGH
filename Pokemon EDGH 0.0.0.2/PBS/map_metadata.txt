@@ -1,0 +1,103 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[042]   # Pueblo Paleta
+Name = Pueblo Paleta
+Outdoor = true
+ShowArea = true
+Bicycle = true
+#-------------------------------
+[043]   # Casa de \PN's
+Name = Casa de Mamá
+ShowArea = true
+#-------------------------------
+[048]   # Cuarto de \PN's
+Name = Mi Habitación
+ShowArea = true
+#-------------------------------
+[076]   # Casa de \\v[12]
+Name = Casa de \\v[12]
+ShowArea = true
+#-------------------------------
+[077]   # Laboratorio de Oak
+Name = Laboratorio de Oak
+ShowArea = true
+#-------------------------------
+[078]   # Ruta 1
+Name = Ruta 1
+Outdoor = true
+ShowArea = true
+Bicycle = true
+#-------------------------------
+[079]   # Ciudad Verde
+Name = Ciudad Verde
+Outdoor = true
+ShowArea = true
+Bicycle = true
+#-------------------------------
+[081]   # Centro Pokémon
+Name = Centro Pokémon
+ShowArea = true
+#-------------------------------
+[083]   # Casa
+#-------------------------------
+[086]   # Ruta 2
+Name = Ruta 2
+Outdoor = true
+ShowArea = true
+Bicycle = true
+#-------------------------------
+[087]   # Bosque Verde
+Name = Bosque Verde
+Outdoor = true
+ShowArea = true
+Bicycle = true
+#-------------------------------
+[090]   # Ruta 2
+Name = Ruta 2
+Outdoor = true
+ShowArea = true
+Bicycle = true
+#-------------------------------
+[091]   # Ciudad Plateada
+Name = Ciudad Plateada
+Outdoor = true
+ShowArea = true
+Bicycle = true
+#-------------------------------
+[093]   # Interseccion
+Name = Interseccion
+Outdoor = true
+Bicycle = true
+#-------------------------------
+[094]   # Centro Pokémon
+Name = Centro Pokémon
+ShowArea = true
+#-------------------------------
+[095]   # Tienda Pokémon
+Name = Tienda Pokémon
+ShowArea = true
+#-------------------------------
+[096]   # Gimnasio de Ciudad Plateada
+Name = Gimnasio de Ciudad Plateada
+ShowArea = true
+#-------------------------------
+[099]   # Museo
+Name = Museo Pokémon
+ShowArea = true
+#-------------------------------
+[100]   # Museo
+#-------------------------------
+[101]   # Ruta 3
+Name = Ruta 3
+Outdoor = true
+ShowArea = true
+Bicycle = true
+#-------------------------------
+[171]   # Ruta 22
+Name = Ruta 22
+Outdoor = true
+Bicycle = true
+#-------------------------------
+[352]   # Tienda Pokemon
+Name = Tienda Pokémon
+ShowArea = true

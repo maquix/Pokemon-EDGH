@@ -1,0 +1,38 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+# Ciudad Celeste (1) - Ruta 4 (106)
+1,West,1,106,East,0
+# Ruta 24 (8) - Ciudad Celeste (1)
+8,South,0,1,North,0
+# Ruta 25 (9) - Ciudad Celeste (1)
+9,West,25,1,East,0
+# Ruta 5 (12) - Ciudad Celeste (1)
+12,North,0,1,South,10
+# Ruta 24 (8) - Ruta 4 (106)
+8,West,26,106,East,0
+# Ruta 25 (9) - Ruta 24 (8)
+9,West,0,8,East,0
+# Cabo Celeste (10) - Ruta 25 (9)
+10,West,0,9,East,0
+# Ruta 11 (155) - Ciudad Carmín (19)
+155,West,0,19,East,1
+# Ruta 2 (90) - Ciudad Plateada (91)
+90,North,0,91,South,2
+# Ruta 3 (101) - Ruta 2 (90)
+101,South,0,90,North,54
+# Ruta 3 (101) - Ciudad Plateada (91)
+101,West,0,91,East,15
+# Ruta 1 (78) - Ciudad Verde (79)
+78,North,0,79,South,7
+# Ruta 2 (86) - Ciudad Verde (79)
+86,South,0,79,North,0
+# Interseccion (93) - Ciudad Verde (79)
+93,East,0,79,West,21
+# Pueblo Paleta (42) - Ruta 1 (78)
+42,North,0,78,South,0
+# Ruta 21 (170) - Pueblo Paleta (42)
+170,North,3,42,South,0
+# Interseccion (93) - Ruta 2 (86)
+93,East,0,86,West,61
+# Interseccion (93) - Ruta 22 (171)
+93,West,4,171,East,0

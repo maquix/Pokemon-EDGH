@@ -1,0 +1,179 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[BEAUTY,Bridget]
+LoseText = ¡Mi Skitty!
+Pokemon = SKITTY,18
+#-------------------------------
+[BUGCATCHER,Juan]
+LoseText = Ahh...buen combate
+Pokemon = WEEDLE,5
+Pokemon = METAPOD,8
+#-------------------------------
+[BUGCATCHER,Manuel]
+LoseText = Ahh...buen combate
+Pokemon = CATERPIE,5
+Pokemon = KAKUNA,8
+#-------------------------------
+[BUGCATCHER,Rick]
+LoseText = ...
+Pokemon = CATERPIE,7
+#-------------------------------
+[CAMPER,Jeff]
+LoseText = ¡Buen combate!
+Pokemon = SPEAROW,16
+Pokemon = SENTRET,16
+#-------------------------------
+[CAMPER,Jeff,1]
+LoseText = ¡Me has vuelto a ganar!
+Pokemon = FEAROW,29
+Pokemon = FURRET,29
+#-------------------------------
+[CAMPER,Liam]
+LoseText = ¡Buen combate!
+Pokemon = GEODUDE,10
+	Moves = SANDSTORM,ROLLOUT,ROCKPOLISH
+Pokemon = BONSLY,11
+	Moves = ROCKTHROW,FLAIL,COPYCAT
+#-------------------------------
+[CAMPER,Lucas]
+LoseText = ¡Buen combate!
+Pokemon = DIGLETT,12
+	Moves = ASTONISH,MUDSLAP,SCRATCH,SANDATTACK
+Pokemon = SANDSHREW,12
+	Moves= POISONSTING,SANDATTACK,ROLLOUT,FURYCUTTER
+#-------------------------------
+[CHAMPION,Blue]
+LoseText = ¡Buen combate!
+Pokemon = VENUSAUR,63
+    Item = SITRUSBERRY
+Pokemon = CHARIZARD,63
+    Item = SITRUSBERRY
+Pokemon = BLASTOISE,63
+    Item = SITRUSBERRY
+#-------------------------------
+[COOLCOUPLE,Alice & Bob]
+LoseText = ¡Nuestro trabajo en equipo falló!
+Pokemon = TURTWIG,19
+Pokemon = CHIMCHAR,19
+#-------------------------------
+[CRUSHKIN,Proton]
+LoseText = ¡Has ganado esta vez, la próxima no la tendrás tan facil!
+Pokemon = NIDORANmA,7
+    Shadow = true
+Pokemon = NIDORANfE,7
+    Shadow = true
+#-------------------------------
+[FISHERMAN,Andrew]
+LoseText = ...
+Pokemon = MAGIKARP,14
+Pokemon = MAGIKARP,18
+#-------------------------------
+[HIKER,Ford]
+LoseText = ¡Eres mejor que yo!
+Pokemon = MACHOP,19
+#-------------------------------
+[LASS,Crissy]
+LoseText = ¡No tenías que ganar tan convincentemente!
+Pokemon = PLUSLE,17
+Pokemon = MINUN,17
+#-------------------------------
+[LASS,Janice]
+LoseText = ¡No tenías que ganar tan convincentemente!
+Pokemon = BELLSPROUT,13
+Pokemon = ODDISH,14
+Pokemon = PARAS,15
+#-------------------------------
+[LEADER_Brock,Brock, 1]
+Items = FULLRESTORE,FULLRESTORE
+LoseText = Muy bien.
+Pokemon = GEODUDE,15
+    Moves = SANDSTORM,ROCKSMASH,ROCKPOLISH,ROCKTOMB
+    AbilityIndex = 1
+    Nature = IMPISH
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 100,158,126,0,0,126
+Pokemon = ONIX,15
+    Name = Rocky
+    Moves = ROLLOUT,DRAGONBREATH,ROCKSMASH,ROCKTOMB
+    AbilityIndex = 1
+    Nature = IMPISH
+    Item = SITRUSBERRY
+    Gender = male
+    IV = 31,31,31,31,31,31
+    EV = 100,158,126,0,0,126
+    Shiny = true
+    Ball = HEAVYBALL
+#-------------------------------
+[PICNICKER,Susie]
+LoseText = ¡Derrotado! ¡Oh, no!
+Pokemon = MEOWTH,18
+#-------------------------------
+[PICNICKER,Susie,1]
+LoseText = Derrotado! ¡Oh, no!
+Pokemon = PERSIAN,32
+#-------------------------------
+[POKEMONTRAINER_May,May]
+LoseText = ...
+Pokemon = COMBUSKEN,19
+#-------------------------------
+[RIVAL1,Blue]
+LoseText = No está nada mal.
+Pokemon = PIDGEOTTO,17
+Pokemon = RATTATA,15
+Pokemon = BULBASAUR,18
+#-------------------------------
+[RIVAL1,Blue,1]
+LoseText = No está nada mal.
+Pokemon = PIDGEOTTO,17
+Pokemon = RATTATA,15
+Pokemon = CHARMANDER,18
+#-------------------------------
+[RIVAL1,Blue,2]
+LoseText = No está nada mal.
+Pokemon = PIDGEOTTO,17
+Pokemon = RATTATA,15
+Pokemon = SQUIRTLE,18
+#-------------------------------
+[SWIMMER2_F,Ariel]
+LoseText = ...
+Pokemon = STARYU,15
+Pokemon = GOLDEEN,11
+#-------------------------------
+[TEAMROCKET_F,Grunt,1]
+LoseText = ¡Eres mejor que yo!
+Pokemon = BURMY,19
+Pokemon = WINGULL,19
+Pokemon = ELECTABUZZ,20
+    Shadow = true
+#-------------------------------
+[TEAMROCKET_M,Grunt]
+LoseText = ¡Eres mejor que yo!
+Pokemon = PIDGEY,3
+    Shadow = true
+#-------------------------------
+[TEAMROCKET_M,Grunt1]
+LoseText = ¡Eres mejor que yo!
+Pokemon = SPEAROW,3
+    Shadow = true
+#-------------------------------
+[TEAMROCKET_M,Grunt,1]
+LoseText = ¡Eres mejor que yo!
+Pokemon = WEEPINBELL,21
+    Shadow = true
+#-------------------------------
+[YOUNGSTER,Ben]
+LoseText = ¡No! ¡Eh perdido!
+Pokemon = RATTATA,13
+Pokemon = EKANS,15
+#-------------------------------
+[YOUNGSTER,Juan]
+LoseText = ¡No! ¡Eh perdido!
+Pokemon = SPEAROW,10
+Pokemon = PIDGEOTTO,18
+#-------------------------------
+[YOUNGSTER,Manuel]
+LoseText = ¡No! ¡Eh perdido!
+Pokemon = NIDORANfE,12
+Pokemon = MANKEY,15

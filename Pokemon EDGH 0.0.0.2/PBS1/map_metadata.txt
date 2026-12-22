@@ -1,0 +1,396 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+#-------------------------------
+[001]   # Cerulean City
+Name = Intro
+#-------------------------------
+[002]   # Pokemon Center
+Name = Lappet Town
+Outdoor = true
+ShowArea = true
+MapPosition = 0,13,12
+BattleBack = field
+#-------------------------------
+[003]   # PokeMart
+Name = \PN's house
+HealingSpot = 2,8,8
+MapPosition = 0,13,12
+#-------------------------------
+[004]   # Gym
+Name = Pokémon Lab
+MapPosition = 0,13,12
+#-------------------------------
+[005]   # House
+Name = Route 1
+Outdoor = true
+ShowArea = true
+MapPosition = 0,13,11
+BattleBack = field
+#-------------------------------
+[006]   # House
+Name = Route 1
+MapPosition = 0,13,11
+#-------------------------------
+[007]   # Car Shop
+Name = Cedolan City
+Outdoor = true
+ShowArea = true
+MapPosition = 0,13,10
+MapSize = 2,11
+#-------------------------------
+[008]   # Route 24
+Name = Lappet Town
+MapPosition = 0,13,12
+#-------------------------------
+[009]   # Route 25
+Name = Cedolan City
+HealingSpot = 8,17,11
+MapPosition = 0,14,10
+#-------------------------------
+[010]   # Cerulean Cape
+Name = Cedolan City
+MapPosition = 0,13,10
+BattleBack = indoor3
+Environment = Rock
+Flags = DisableBoxLink
+#-------------------------------
+[011]   # Bill's Lighthouse
+Name = Cedolan City
+MapPosition = 0,14,10
+#-------------------------------
+[012]   # Route 5
+Name = Cedolan City
+MapPosition = 0,14,10
+#-------------------------------
+[013]   # Day Care Center
+Name = Cedolan City
+MapPosition = 0,14,10
+#-------------------------------
+[014]   # Underground
+Name = Cedolan City
+MapPosition = 0,13,10
+#-------------------------------
+[015]   # Gate
+Name = Cedolan City
+MapPosition = 0,13,10
+#-------------------------------
+[016]   # Route 6
+Name = Cedolan City
+MapPosition = 0,13,10
+#-------------------------------
+[017]   # Saffron City
+Name = Cedolan City
+MapPosition = 0,13,10
+#-------------------------------
+[018]   # Gate
+Name = Cedolan City
+MapPosition = 0,13,10
+#-------------------------------
+[019]   # Vermillion City
+Name = Cedolan City
+MapPosition = 0,13,10
+#-------------------------------
+[020]   # Pokemon Center
+Name = Cedolan City
+MapPosition = 0,13,10
+#-------------------------------
+[021]   # PokeMart
+Name = Route 2
+Outdoor = true
+ShowArea = true
+Weather = Rain,100
+MapPosition = 0,14,8
+BattleBack = field
+MapSize = 1,11
+#-------------------------------
+[023]   # House
+Name = Lerucean Town
+Outdoor = true
+ShowArea = true
+MapPosition = 0,15,8
+#-------------------------------
+[024]   # Gym
+Name = Lerucean Town
+HealingSpot = 23,11,15
+MapPosition = 0,15,8
+#-------------------------------
+[025]   # Fan Club
+Name = Lerucean Town
+MapPosition = 0,15,8
+#-------------------------------
+[026]   # Port
+Name = Lerucean Town
+MapPosition = 0,15,8
+#-------------------------------
+[027]   # S.S. Anne
+Name = Lerucean Town
+MapPosition = 0,15,8
+#-------------------------------
+[028]   # Room 1
+Name = Natural Park
+Outdoor = true
+ShowArea = true
+MapPosition = 0,16,8
+BattleBack = field
+Flags = MossRock
+#-------------------------------
+[029]   # Room 2 (Yours)
+Name = Natural Park
+Bicycle = true
+MapPosition = 0,16,8
+#-------------------------------
+[030]   # Captains Hallway
+Name = Natural Park
+MapPosition = 0,16,8
+#-------------------------------
+[031]   # Captain's Quaters
+Name = Route 3
+Outdoor = true
+ShowArea = true
+MapPosition = 0,14,6
+BattleBack = field
+MapSize = 2,1101
+#-------------------------------
+[034]   # PokeMart
+Name = Route 3
+Bicycle = true
+MapPosition = 0,15,6
+BattleBack = cave1
+Environment = Cave
+Flags = IceRock
+#-------------------------------
+[035]   # House
+Name = Ingido Plateau
+Outdoor = true
+ShowArea = true
+MapPosition = 0,13,6
+#-------------------------------
+[036]   # Gym
+Name = Ingido Plateau
+HealingSpot = 35,17,7
+MapPosition = 0,13,6
+#-------------------------------
+[037]   # Fighting Dojo
+Name = Ingido Plateau
+MapPosition = 0,13,6
+BattleBack = elite1
+Flags = DisableBoxLink
+#-------------------------------
+[038]   # Silph Co.
+Name = Ingido Plateau
+MapPosition = 0,13,6
+Flags = DisableBoxLink
+#-------------------------------
+[039]   # 2F
+Name = Route 4
+Outdoor = true
+ShowArea = true
+MapPosition = 0,11,6
+BattleBack = field
+MapSize = 2,11
+#-------------------------------
+[040]   # 3F
+Name = Route 4
+Outdoor = true
+ShowArea = true
+BicycleAlways = true
+MapPosition = 0,11,6
+#-------------------------------
+[041]   # 4F
+Name = Route 5
+Outdoor = true
+ShowArea = true
+BicycleAlways = true
+MapPosition = 0,11,7
+MapSize = 1,111
+#-------------------------------
+[044]   # 5F
+Name = Route 6
+Outdoor = true
+ShowArea = true
+MapPosition = 0,11,10
+BattleBack = field
+MapSize = 2,11
+#-------------------------------
+[045]   # 6F
+Name = Route 6
+Outdoor = true
+ShowArea = true
+BicycleAlways = true
+MapPosition = 0,11,10
+#-------------------------------
+[046]   # 7F
+Name = Route 4
+Bicycle = true
+MapPosition = 0,12,6
+#-------------------------------
+[047]   # 8F
+Name = Route 7
+Outdoor = true
+ShowArea = true
+Weather = Rain,0
+MapPosition = 0,15,10
+BattleBack = rocky
+MapSize = 2,11
+Environment = Rock
+#-------------------------------
+[049]   # 9F
+Name = Route 7
+Bicycle = true
+MapPosition = 0,16,10
+BattleBack = cave1
+Environment = Cave
+Flags = Magnetic,DistortionWorld
+#-------------------------------
+[050]   # 10F
+Name = Route 7
+Bicycle = true
+MapPosition = 0,16,10
+DarkMap = true
+BattleBack = cave3
+Environment = Cave
+Flags = Magnetic,DistortionWorld
+#-------------------------------
+[051]   # Gym 2
+Name = Route 7
+Bicycle = true
+MapPosition = 0,16,10
+Dungeon = true
+BattleBack = cave2
+Environment = Cave
+Flags = Magnetic,DistortionWorld
+#-------------------------------
+[052]   # Cinnabar Island
+Name = Battle Frontier
+Outdoor = true
+ShowArea = true
+MapPosition = 0,17,10
+#-------------------------------
+[053]   # Pokemon Center
+Name = Battle Frontier
+HealingSpot = 52,17,14
+MapPosition = 0,17,10
+#-------------------------------
+[054]   # PokeMart
+Name = Battle Frontier
+MapPosition = 0,17,10
+#-------------------------------
+[055]   # House
+Name = Battle Frontier
+HealingSpot = 52,30,10
+MapPosition = 0,17,10
+#-------------------------------
+[056]   # House
+Name = Battle Frontier
+MapPosition = 0,17,10
+BattleBack = indoor1
+Flags = DisableBoxLink
+#-------------------------------
+[057]   # Gym
+Name = Battle Frontier
+MapPosition = 0,17,10
+#-------------------------------
+[058]   # Pokemon Lab
+Name = Battle Frontier
+MapPosition = 0,17,10
+#-------------------------------
+[059]   # Room 1
+Name = Battle Frontier
+MapPosition = 0,17,10
+BattleBack = indoor1
+Flags = DisableBoxLink
+#-------------------------------
+[060]   # Room 2
+Name = Battle Frontier
+MapPosition = 0,17,10
+#-------------------------------
+[061]   # Room 3
+Name = Battle Frontier
+MapPosition = 0,17,10
+BattleBack = indoor1
+Flags = DisableBoxLink
+#-------------------------------
+[062]   # Pokémon Mansion
+Name = Battle Frontier
+MapPosition = 0,17,10
+#-------------------------------
+[063]   # Volcano
+Name = Battle Frontier
+MapPosition = 0,17,10
+Flags = DisableBoxLink
+#-------------------------------
+[064]   # Volcano 2
+Name = Battle Frontier
+MapPosition = 0,17,10
+BattleBack = indoor1
+Flags = DisableBoxLink
+#-------------------------------
+[065]   # Lavender Town
+Name = Battle Frontier
+MapPosition = 0,17,10
+Flags = DisableBoxLink
+#-------------------------------
+[066]   # Pokemon Center
+Name = Safari Zone
+Outdoor = true
+ShowArea = true
+MapPosition = 0,12,12
+BattleBack = field
+#-------------------------------
+[067]   # PokeMart
+Name = Safari Zone
+MapPosition = 0,12,12
+#-------------------------------
+[068]   # Fuji House
+Name = Safari Zone
+Outdoor = true
+ShowArea = true
+MapPosition = 0,12,12
+SafariMap = true
+BattleBack = forest
+Environment = Forest
+#-------------------------------
+[069]   # Namerater
+Name = Route 8
+Outdoor = true
+ShowArea = true
+MapPosition = 0,13,13
+DiveMap = 70
+BattleBack = field
+#-------------------------------
+[070]   # House
+Name = Route 8
+MapPosition = 0,13,13
+BattleBack = underwater
+Environment = Underwater
+#-------------------------------
+[071]   # Pokemon Tower
+Name = Route 8
+MapPosition = 0,13,13
+#-------------------------------
+[072]   # Indigo Plateau
+Name = Berth Island
+Outdoor = true
+ShowArea = true
+Weather = Storm,50
+MapPosition = 0,18,17
+BattleBack = field
+Flags = DistortionWorld
+#-------------------------------
+[073]   # Building Center
+Name = Faraday Island
+Outdoor = true
+ShowArea = true
+MapPosition = 0,22,16
+BattleBack = field
+Flags = DistortionWorld
+#-------------------------------
+[074]   # Room 1
+Name = Route 6
+Bicycle = true
+MapPosition = 0,12,10
+#-------------------------------
+[075]   # Room 2
+Name = Tiall Region
+Outdoor = true
+MapPosition = 1,13,16
+BattleBack = city
